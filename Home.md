@@ -12,4 +12,6 @@ Everyone but one NVA commander, one Police Officer (Vopo) and one Informer (Stas
 
 Over time more and more civilians get caught. Each time this leads to a cutscene for the specific player in which he can decide to either
 * skip it and become an informer/police
-* endure till the end and get a 50% chance to get a retry or become an informer/police member
+* endure it and get a 50% chance to get a retry or become an informer/police member
+
+## Goals
